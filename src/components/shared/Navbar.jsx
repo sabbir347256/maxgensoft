@@ -664,6 +664,13 @@ const Navbar = () => {
           </div>
 
           <div className="flex flex-col gap-3">
+            <Link href="/pricing">
+              <h2
+                className={`flex items-center gap-1 font-mesedium transition-colors `}
+              >
+                Pricing
+              </h2>
+            </Link>
             <div className="border-b border-gray-800 pb-3">
               <button
                 onClick={() => toggleMobileSubmenu("Industries")}
