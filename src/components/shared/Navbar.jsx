@@ -308,6 +308,17 @@ const Navbar = () => {
           </Link>
 
           <div className="hidden lg:flex items-center gap-8 relative">
+            <Link href="/pricing">
+              <button
+                className={`flex items-center gap-1 text-sm font-medium transition-colors ${
+                  scrolled
+                    ? "text-slate-200 hover:text-sky-400"
+                    : "text-white hover:text-cyan-400 cursor-pointer"
+                }`}
+              >
+                Pricing
+              </button>
+            </Link>
             {[
               "Industries",
               "Services",
@@ -526,8 +537,8 @@ const Navbar = () => {
                           Transforming Sectors
                         </h4>
                         <p className="text-xs text-gray-500 leading-relaxed">
-                          See how Ollyex is driving digital transformation across
-                          industries with specialized solutions.
+                          See how Ollyex is driving digital transformation
+                          across industries with specialized solutions.
                         </p>
                       </div>
 
