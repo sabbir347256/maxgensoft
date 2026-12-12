@@ -14,9 +14,24 @@ import {
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 
 import web_developer from "../../../../../public/web-developer.jpeg";
+import ceoimage from "../../../images/ceo.jpeg";
 
 const OurTeam = () => {
   const teamMembers = [
+    {
+      name: "Rupok Deholovi",
+      role: "CEO",
+      bio: "Driving product roadmap, UX strategy, and business scaling for cutting-edge digital platforms.",
+      image:
+        "https://res.cloudinary.com/dq3x7l1yr/image/upload/v1797066356/ceo_anuqyg.jpg",
+      skills: ["Product Management", "UI/UX", "SaaS Strategy", "Marketing"],
+      socials: {
+        github: "https://github.com",
+        linkedin: "https://linkedin.com",
+        twitter: "https://twitter.com",
+        email: "adnan@example.com",
+      },
+    },
     {
       name: "Sabbir Ahmmed",
       role: "Lead Full-Stack Developer",
@@ -31,20 +46,7 @@ const OurTeam = () => {
         email: "sabbir@example.com",
       },
     },
-    {
-      name: "Adnan Chowdhury",
-      role: "Product Strategist & Co-Founder",
-      bio: "Driving product roadmap, UX strategy, and business scaling for cutting-edge digital platforms.",
-      image:
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600",
-      skills: ["Product Management", "UI/UX", "SaaS Strategy", "Marketing"],
-      socials: {
-        github: "https://github.com",
-        linkedin: "https://linkedin.com",
-        twitter: "https://twitter.com",
-        email: "adnan@example.com",
-      },
-    },
+
     {
       name: "Tanvir Hossain",
       role: "Backend & Cloud Engineer",
